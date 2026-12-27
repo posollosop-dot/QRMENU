@@ -1,0 +1,12 @@
+{
+  "name": "menuverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MENUVERSE — multi-tenant QR-menu platform for restaurants and cafes",
+  "scripts": {
+    "start": "node local-server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
